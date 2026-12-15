@@ -20,3 +20,6 @@ Direkt unter `<!-- NEUE POSTS HIER EINFÜGEN ... -->` einen Block einfügen. Far
 </section>
 ```
 Nur geprüfte Links aus dem Upload-Paket („Quellen-Links“). Posts älter als ca. 6 Wochen nach unten verschieben oder entfernen. Block erst am Posting-Tag live schalten.
+
+## Impressum und Datenschutz
+`impressum.html` und `datenschutz.html` sind Vorlagen mit Platzhaltern in eckigen Klammern. Kevin trägt seine Angaben selbst direkt hier auf GitHub ein (Datei öffnen → Stift → Platzhalter ersetzen → Commit). Danach die Zeile mit `class="hinweis"` löschen. Diese beiden Dateien werden NUR in diesem Repo gepflegt, nicht im Projekt-Repo gespiegelt (dort bleiben Platzhalter).
